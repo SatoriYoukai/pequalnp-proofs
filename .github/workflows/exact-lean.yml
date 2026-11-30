@@ -1,0 +1,59 @@
+name: Exact Lean verification
+
+on:
+  push:
+    branches: [pnp-sol-verify-wave2-20261201]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pnp-sol-exact-lean-wave2
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'SatoriYoukai/pequalnp-proofs'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      BASE: 09b62e0958281e4132c9ba0e3d9434cfc9d27217
+    steps:
+      - name: Retrieve verification inputs by commit
+        run: |
+          set -euo pipefail
+          git init -q inputs
+          git -C inputs remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -C inputs sparse-checkout set verify-sol
+          git -C inputs fetch -q --no-tags --depth 1 --filter=blob:none origin "$GITHUB_SHA"
+          git -C inputs checkout -q --detach FETCH_HEAD
+          test "$(git -C inputs rev-parse HEAD)" = "$GITHUB_SHA"
+
+      - name: Prepare the pinned Lean and Mathlib base
+        id: prepare
+        run: bash inputs/verify-sol/prepare.sh
+
+      - name: Exact verdict for L_meta_114380
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: bash inputs/verify-sol/check.sh L_meta_114380 330 01ca7b861ea554c56a354ea608851cac133235dace5b63b55aa14d7e691eafcb cc5cf4ea87db176d2cca876f5a22518130ec272c3d150342dc748913135191bc
+
+      - name: Exact verdict for L_meta_115219
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: bash inputs/verify-sol/check.sh L_meta_115219 610 f59b56d79edce601d4d8c80514c050536072a93f3f9984c0f35942b368472be4 b3361f8cef645e68a91d95c85081d1400fbd823324ca669fdb772b9cd66bc2e8
+
+      - name: Exact verdict for V_meta_112240__k11
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: bash inputs/verify-sol/check.sh V_meta_112240__k11 450 fd562bbc3153b0cff6070238a642f15151de45b4d8c4f63c9adbc1d61971a0e1 d7a72f2fc15379abb399f4122f33d59cea6f81a312ac650896533476f47cc5f2
+
+      - name: Exact verdict for L_meta_115101
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: bash inputs/verify-sol/check.sh L_meta_115101 420 10790c23e208bd0f0f03b08dcae2b245a526c1ccedd0d895395a1362f12d7c3b 725f963d14d0ea29e18e46c7de1747cb00d4210bff7f9e7315611d171e23b976
+
+      - name: Exact verdict for V_meta_113958__k11
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: bash inputs/verify-sol/check.sh V_meta_113958__k11 450 380306208956932015af60bb66b4b93ce661507900a0c39e24408792487d855b 4df18033bd86a392b5beada42e6719ed9401bdedf6ae19162b7ed461a76f8c77
+
+      - name: Report aggregate status
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          test "$(wc -l < "$RUNNER_TEMP/pnp-successes")" -eq 5
