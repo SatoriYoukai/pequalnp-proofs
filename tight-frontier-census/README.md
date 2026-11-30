@@ -33,3 +33,15 @@ Suppose m=s. Any completion without NOT is monotone over its frontier, even if a
 For every budget below the witness gate count, the checker verifies all 128 subsets of the input frontier and every successor of each listed positive-budget state. A viable root or successor must be listed in the appropriate bucket. A singleton equal to the target causes verification to fail immediately. This includes a terminal reached with unused budget. This finite induction excludes every smaller normalized witness. The generator uses a different traversal and different implementations of the hull and sign checks. A cap or candidate found on sample rows is an inconclusive search result until a full witness or valid closure has been replayed.
 
 These are computational certificates with a mathematical normalization and pruning argument. Lean kernel admission is a separate task.
+
+## Initial dense pilot
+
+The earlier frontier run hit its 33,000-state cap for these cases. With the additional tests, the retained lists and independent closure counts were as follows.
+
+| Table | Minimum gates | Listed states | Replay obligations |
+| --- | ---: | ---: | ---: |
+| L-meta-114458 | 11 | 4,372 | 607,150 |
+| L-meta-114586 | 11 | 5,344 | 741,825 |
+| L-meta-114906 | 11 | 4,155 | 579,665 |
+
+The later pass also found a 10-gate AND/OR witness for L-meta-114605, whose initial witness had 11 gates. A fresh closure through budget nine used 335 listed states and 45,871 replay obligations. For L-meta-114667 the same improvement used 189 states and 27,736 obligations. Each lower and upper check in these examples used all 128 rows.
