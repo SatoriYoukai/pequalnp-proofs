@@ -1,0 +1,33 @@
+name: Exact Lean verification
+
+on:
+  push:
+    branches: [pnp-sol-verify-20261201]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pnp-sol-exact-lean
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'SatoriYoukai/pequalnp-proofs'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      BASE: 09b62e0958281e4132c9ba0e3d9434cfc9d27217
+    steps:
+      - name: Retrieve verification inputs by commit
+        run: |
+          set -euo pipefail
+          git init -q inputs
+          git -C inputs remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -C inputs sparse-checkout set verify-sol
+          git -C inputs fetch -q --no-tags --depth 1 --filter=blob:none origin "$GITHUB_SHA"
+          git -C inputs checkout -q --detach FETCH_HEAD
+          test "$(git -C inputs rev-parse HEAD)" = "$GITHUB_SHA"
+
+      - name: Build the canonical base and check candidates
+        run: bash inputs/verify-sol/verify.sh
