@@ -1,0 +1,2 @@
+PEqualNP.MetaComplexity.HasCircuitSize 7 (fun x : Fin 7 → Bool => (340282366920912669911534485789875372032 : ℕ).testBit (PEqualNP.MetaComplexity.tableIndex x)) 12 ∧
+  ∀ t : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 7 (fun x : Fin 7 → Bool => (340282366920912669911534485789875372032 : ℕ).testBit (PEqualNP.MetaComplexity.tableIndex x)) t → 12 ≤ t
