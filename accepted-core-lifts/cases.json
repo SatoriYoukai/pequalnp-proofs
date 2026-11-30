@@ -119,6 +119,118 @@
     "output": 18
   },
   {
+    "unit": 111943,
+    "target": 340282366920937254260852987207594541056,
+    "core": 18446742909722095616,
+    "gate": "or",
+    "frozen": 2,
+    "partner": 3,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      0,
+      3,
+      2,
+      1
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      0,
+      3,
+      2,
+      1
+    ],
+    "from_dual": true,
+    "archive_table": 16764905253241415808,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76798__k10",
+    "proved_value": 11,
+    "source_sha256": "1d551623b4c29ec517e6402eaca852549c3b615eb0fd2f2147a9a01b0915628c",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76798__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 111954,
     "target": 340282366920937254482214758382441594880,
     "core": 18446742961310924800,
@@ -224,6 +336,118 @@
         "or",
         [
           13,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 111956,
+    "target": 340282366920937254519108247556339986432,
+    "core": 18446742969901574848,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      0,
+      3,
+      4,
+      5,
+      1,
+      2
+    ],
+    "dual_permutation": [
+      0,
+      4,
+      5,
+      3,
+      1,
+      2
+    ],
+    "from_dual": false,
+    "archive_table": 18446461426206308584,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77078__k10",
+    "proved_value": 11,
+    "source_sha256": "6c4e05d254adf091fe0a4f5c01e8811c7ad72db2cf4b305db91c363b54b34cce",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77078__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
           16
         ]
       ]
@@ -343,6 +567,118 @@
     "output": 17
   },
   {
+    "unit": 112183,
+    "target": 340282366920938461895401361032251228160,
+    "core": 18446743708635283456,
+    "gate": "or",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      3,
+      5,
+      4,
+      2,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18368756723216869608,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77024__k10",
+    "proved_value": 11,
+    "source_sha256": "26cfd0f84448d730cc8234b3ede63ee5e9f1a5d71e464934812eb7de1aa77ee3",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77024__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 112234,
     "target": 340282366920938462891525524589371195392,
     "core": 18446744043641413632,
@@ -448,6 +784,1014 @@
         "or",
         [
           13,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112238,
+    "target": 340282366920938462891525540051253460992,
+    "core": 18446744043643772928,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      4,
+      5,
+      2,
+      3,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      5,
+      2,
+      3,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18368756714660490984,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77020__k10",
+    "proved_value": 11,
+    "source_sha256": "772316efa28c9ceb3d2eafaca3527e4d97928546541ef0711144965cef3ce413",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77020__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112240,
+    "target": 340282366920938462891525540875128061952,
+    "core": 18446743940561420288,
+    "gate": "or",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18368189366660557032,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77400__k10",
+    "proved_value": 11,
+    "source_sha256": "f88ed332d11b6ea96cd1650af6103c04eca4e000ffff83cc38c33d7b66ac3d7a",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77400__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112242,
+    "target": 340282366920938463075992981612928172032,
+    "core": 18446744069414382592,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      3,
+      4,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      2,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16753540699982430336,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77152__k10",
+    "proved_value": 11,
+    "source_sha256": "bdc01714191f56592a1536240b1af03dcfe861b7dfa9b6a06bc416c23b324a0a",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77152__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112276,
+    "target": 340282366920938463186673146086435119104,
+    "core": 18446744060802301056,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      2,
+      4,
+      5,
+      1,
+      3,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      2,
+      3,
+      1,
+      4,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18374403832150948488,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77498__k10",
+    "proved_value": 11,
+    "source_sha256": "9b9b1e44f72efe171ac8fefb839f65bc04e61e0476072c7768ddd52d6bcee099",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77498__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          6
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112303,
+    "target": 340282366920938463334247391189146796032,
+    "core": 18446744069413468160,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      4,
+      5,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16755792499661897856,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77559__k10",
+    "proved_value": 11,
+    "source_sha256": "ad5b446cdc648a12d787ca99d64cc1fb4ae06f8ac9127c3276e8ea5470c4ac99",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77559__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          16,
+          13
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112345,
+    "target": 340282366920938463444927565325966245888,
+    "core": 18446744069394460672,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      2,
+      4,
+      3,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18369895817297197736,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77476__k10",
+    "proved_value": 11,
+    "source_sha256": "dce61f7129cedd76257d56b6c70e5dd995014060d02185628c2aabb475af42b3",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77476__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112352,
+    "target": 340282366920938463463374607358751719552,
+    "core": 18446744000693059712,
+    "gate": "or",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      1,
+      3,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      3,
+      5,
+      2,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16764835056295380992,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77576__k10",
+    "proved_value": 11,
+    "source_sha256": "e3192cf0a32971c85fdccbc1eea4f65059c7d8cd96a257b52397c5db016aa11b",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77576__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          5,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112353,
+    "target": 340282366920938463463374607418877591680,
+    "core": 18446744060818931840,
+    "gate": "or",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 0,
+    "permutation": [
+      5,
+      2,
+      3,
+      4,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16764834918858530816,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_75828__k10",
+    "proved_value": 11,
+    "source_sha256": "df9195c7e4c8029dae5ef2cc522f23845acca5734dbb0082bc70be1dc61ea710",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_75828__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112355,
+    "target": 340282366920938463463374607427456399360,
+    "core": 18446744069397739520,
+    "gate": "or",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 0,
+    "permutation": [
+      4,
+      5,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      3,
+      4,
+      2,
+      5,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16755792534021636096,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77155__k10",
+    "proved_value": 11,
+    "source_sha256": "a1d1836ef0fe69354ed4653e008f5020688fc6d62bbc01f52f8287da1d7fdd7e",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77155__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          5,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
           16
         ]
       ]
@@ -561,6 +1905,118 @@
         [
           16,
           15
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112377,
+    "target": 338791546509911306749239190505838870528,
+    "core": 18365954162551685120,
+    "gate": "and",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 1,
+    "permutation": [
+      4,
+      5,
+      3,
+      0,
+      1,
+      2
+    ],
+    "dual_permutation": [
+      4,
+      5,
+      1,
+      0,
+      3,
+      2
+    ],
+    "from_dual": false,
+    "archive_table": 16764905287602710528,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76803__k10",
+    "proved_value": 11,
+    "source_sha256": "21ef0d8240c72bc88f0308f887c881d04eb9a4719a19969d885455244b4603b2",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76803__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          15,
+          16
         ]
       ]
     ],
@@ -791,6 +2247,230 @@
     "output": 17
   },
   {
+    "unit": 112412,
+    "target": 340172882533552094097690171193191038976,
+    "core": 18365904408643895296,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      3,
+      1,
+      2,
+      4,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 18369900206753774248,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77856__k10",
+    "proved_value": 11,
+    "source_sha256": "2bc21e9105bced00ed4cb8a73453460961ff98b0289fd934ace83f4c8914d525",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77856__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112430,
+    "target": 340201886359400601869885006911033573376,
+    "core": 18194692580606738432,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      0,
+      4,
+      5,
+      3,
+      1,
+      2
+    ],
+    "dual_permutation": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      3
+    ],
+    "from_dual": true,
+    "archive_table": 18446461494925130432,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_9966__k10",
+    "proved_value": 11,
+    "source_sha256": "2b780fddca928182975fe4f4f7fc549ed2a86193b2208a8044086186cbd38452",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_9966__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 112436,
     "target": 340204157991596743967146168214234333184,
     "core": 18212732817094213632,
@@ -897,6 +2577,587 @@
         [
           16,
           15
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112629,
+    "target": 340281920767581325477889311618252144640,
+    "core": 18437962002681856000,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      3,
+      2,
+      1,
+      4,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      1,
+      3,
+      2,
+      4,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16764904703485585408,
+    "archive_minimum": 11,
+    "archive_module": "V_meta_77182__k11",
+    "proved_value": 12,
+    "source_sha256": "809c4cc83bd34d4bb0f8b31d403bd144c5dbd8984094316dd1869dda4c569e83",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77182__k11.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          16,
+          17
+        ]
+      ]
+    ],
+    "output": 18
+  },
+  {
+    "unit": 112641,
+    "target": 340281977509568701291791974271385862144,
+    "core": 18441379147918868480,
+    "gate": "and",
+    "frozen": 2,
+    "partner": 3,
+    "neutral": 1,
+    "permutation": [
+      4,
+      5,
+      2,
+      3,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      5,
+      2,
+      1,
+      3,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16764905287602710528,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76803__k10",
+    "proved_value": 11,
+    "source_sha256": "21ef0d8240c72bc88f0308f887c881d04eb9a4719a19969d885455244b4603b2",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76803__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          6
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          6
+        ]
+      ],
+      [
+        "and",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 112664,
+    "target": 340282061496063090445311929887108366336,
+    "core": 18432371811225174016,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      2,
+      3,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16764904703485585408,
+    "archive_minimum": 11,
+    "archive_module": "V_meta_77182__k11",
+    "proved_value": 12,
+    "source_sha256": "809c4cc83bd34d4bb0f8b31d403bd144c5dbd8984094316dd1869dda4c569e83",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77182__k11.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          16,
+          17
+        ]
+      ]
+    ],
+    "output": 18
+  },
+  {
+    "unit": 112788,
+    "target": 340282346698182699931549339648106954752,
+    "core": 18442465327565504512,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      2,
+      4,
+      3,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16764904703485585408,
+    "archive_minimum": 11,
+    "archive_module": "V_meta_77182__k11",
+    "proved_value": 12,
+    "source_sha256": "809c4cc83bd34d4bb0f8b31d403bd144c5dbd8984094316dd1869dda4c569e83",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77182__k11.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          16,
+          17
+        ]
+      ]
+    ],
+    "output": 18
+  },
+  {
+    "unit": 112934,
+    "target": 340282365732206540757962884943313895424,
+    "core": 18445882060619939840,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      0,
+      3,
+      1,
+      2
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      2,
+      3,
+      0,
+      1
+    ],
+    "from_dual": false,
+    "archive_table": 16915775840761997440,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77233__k10",
+    "proved_value": 11,
+    "source_sha256": "d2b6564e9e6338b6c240d4ebf6aef7d6c04ad142f53c2a88d68983f3ac4ea211",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77233__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          16
         ]
       ]
     ],
@@ -1134,6 +3395,118 @@
     "output": 18
   },
   {
+    "unit": 113021,
+    "target": 340282366524426435107567502393090244608,
+    "core": 18446744052214591488,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      5,
+      2,
+      1,
+      3,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18369895817297066664,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76672__k10",
+    "proved_value": 11,
+    "source_sha256": "6f44ff9e45b3021a26905ba7ec240acd98af3a3c6ff5ddcb3672cca3dc167885",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76672__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 113053,
     "target": 340282366682882760136096177580178145280,
     "core": 18446744060804526080,
@@ -1233,6 +3606,118 @@
         [
           14,
           15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113054,
+    "target": 340282366683150914994459447513992658944,
+    "core": 18446744060819062784,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      3,
+      4,
+      2,
+      0,
+      1
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18369882623123975400,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76657__k10",
+    "proved_value": 11,
+    "source_sha256": "9387291cec0bb4ac532cd2cb49d054dbe5f1958b2ec0f060b929750894dea094",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76657__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          13
         ]
       ],
       [
@@ -1358,6 +3843,118 @@
     "output": 17
   },
   {
+    "unit": 113084,
+    "target": 340282366683253975348732528091262353408,
+    "core": 18445899515631239168,
+    "gate": "or",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      0,
+      2,
+      1
+    ],
+    "from_dual": false,
+    "archive_table": 17215267827425536224,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77326__k10",
+    "proved_value": 11,
+    "source_sha256": "842086a552d9d65af3b6f1acc264ae9cebc4620d99c819f460cb1abc8787fd50",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77326__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          6
+        ]
+      ],
+      [
+        "and",
+        [
+          16,
+          14
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 113122,
     "target": 340282366841710300819982216884441317376,
     "core": 18446462568617537536,
@@ -1463,6 +4060,118 @@
         "and",
         [
           15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113134,
+    "target": 340282366915020624609853925687182753792,
+    "core": 18446723049542682624,
+    "gate": "and",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 1,
+    "permutation": [
+      4,
+      3,
+      5,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      3,
+      5,
+      2,
+      0,
+      1
+    ],
+    "from_dual": false,
+    "archive_table": 17215830502466971808,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_78066__k10",
+    "proved_value": 11,
+    "source_sha256": "c23bb96b5fe2dbb9946c178afeff137be02b73db83b4b569e760c1bf9e208151",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_78066__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          9,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          13,
           16
         ]
       ]
@@ -1694,6 +4403,1140 @@
     "output": 17
   },
   {
+    "unit": 113312,
+    "target": 340282366920900839796459481993893117952,
+    "core": 18446743940263624704,
+    "gate": "and",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      3,
+      5,
+      1,
+      2,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16927035286536890504,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76871__k10",
+    "proved_value": 11,
+    "source_sha256": "bb5b2b4587cfc625b5552600917e128cff0dd6f9322e8e3218836dcc9ac04ca6",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76871__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113324,
+    "target": 340282366920912669911534485789875372032,
+    "core": 18446742565316247552,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      1,
+      4,
+      3,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      2,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 17215830502500526240,
+    "archive_minimum": 11,
+    "archive_module": "V_meta_78615__k11",
+    "proved_value": 12,
+    "source_sha256": "aca9b566accb3850c780affd683ab52dd72fdbfdbd8f0b13460f0e4118d69efa",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_78615__k11.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          16,
+          17
+        ]
+      ]
+    ],
+    "output": 18
+  },
+  {
+    "unit": 113437,
+    "target": 340204157991751486472633301500900147200,
+    "core": 18212741613724106752,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      4,
+      5,
+      3,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      4,
+      5,
+      1,
+      0,
+      3,
+      2
+    ],
+    "from_dual": true,
+    "archive_table": 18446461426206309096,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_9955__k10",
+    "proved_value": 11,
+    "source_sha256": "dce15f6a977002dc8f5b10073f4ed82c7ecd72d41ec420defeaea5c899382591",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_9955__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          5
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113513,
+    "target": 340266724190755176941478141811125911552,
+    "core": 18445896079661072384,
+    "gate": "and",
+    "frozen": 4,
+    "partner": 5,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      2,
+      3,
+      0,
+      1
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      1,
+      2,
+      0,
+      3
+    ],
+    "from_dual": false,
+    "archive_table": 17215830502501051040,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77755__k10",
+    "proved_value": 11,
+    "source_sha256": "76e5b7b23dfc9735678b055c12e434e438b23f783815f89bcfc74b2bd0a3539d",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77755__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          8,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          15,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113586,
+    "target": 340277154261437246442406203525074780160,
+    "core": 18446459029598240768,
+    "gate": "and",
+    "frozen": 3,
+    "partner": 4,
+    "neutral": 1,
+    "permutation": [
+      5,
+      3,
+      4,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      3,
+      4,
+      1,
+      0,
+      2
+    ],
+    "from_dual": false,
+    "archive_table": 16927035149104244928,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77261__k10",
+    "proved_value": 11,
+    "source_sha256": "754655ad662a3f627e14adeb0e30a05e9383c0b6ec82bf2e03b8cb565e8cde60",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77261__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113652,
+    "target": 340281938528074048639674337765133123584,
+    "core": 18446720850485837824,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      2,
+      5,
+      3,
+      4,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16927037210686425224,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76883__k10",
+    "proved_value": 11,
+    "source_sha256": "4a7fd1fad14dbb4ca0e4407d45958b076f8c413a445265bc5e9104644114a71e",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76883__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113653,
+    "target": 340281938533025808796815858864729620480,
+    "core": 18446720850754273280,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      2,
+      0,
+      1
+    ],
+    "from_dual": false,
+    "archive_table": 16927037210686441608,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_75918__k10",
+    "proved_value": 11,
+    "source_sha256": "50cf564b244853f73357a9e78060ed657d35a1b64fe2f39d2f60943ad096273e",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_75918__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          8,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          10,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113705,
+    "target": 340282215515611547080300239668524351488,
+    "core": 18440816335647670272,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      2,
+      3,
+      0,
+      1
+    ],
+    "dual_permutation": [
+      3,
+      4,
+      5,
+      1,
+      0,
+      2
+    ],
+    "from_dual": false,
+    "archive_table": 16927037073246963712,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_78001__k10",
+    "proved_value": 11,
+    "source_sha256": "604f58a693a07f7f4c1f83b9e334bc5080ab3cf74c161d47fa7208266fed86db",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_78001__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          15,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 113847,
+    "target": 340282346698182699934539729800680964096,
+    "core": 18442465327968157696,
+    "gate": "and",
+    "frozen": 1,
+    "partner": 2,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      2,
+      1,
+      3,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 16764904703485585408,
+    "archive_minimum": 11,
+    "archive_module": "V_meta_77182__k11",
+    "proved_value": 12,
+    "source_sha256": "809c4cc83bd34d4bb0f8b31d403bd144c5dbd8984094316dd1869dda4c569e83",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77182__k11.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          16,
+          17
+        ]
+      ]
+    ],
+    "output": 18
+  },
+  {
+    "unit": 113958,
+    "target": 340282364464788960963089516736605585408,
+    "core": 18446743940561420288,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18368189366660557032,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77400__k10",
+    "proved_value": 11,
+    "source_sha256": "f88ed332d11b6ea96cd1650af6103c04eca4e000ffff83cc38c33d7b66ac3d7a",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77400__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
     "unit": 114029,
     "target": 340282365727229298692905112754714574848,
     "core": 18446744008998448128,
@@ -1785,6 +5628,230 @@
         "and",
         [
           9,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 114035,
+    "target": 340282365731564563350440967410953486336,
+    "core": 18446744009233463296,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      1,
+      0,
+      2
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      1,
+      2,
+      3,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 18369900172393774304,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77058__k10",
+    "proved_value": 11,
+    "source_sha256": "58dd21cef5e9134a83bd56acc646f265ec86c01358dc117d76599f77913dea2f",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77058__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          12
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          14,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 114044,
+    "target": 340282365732478246817546586366899388416,
+    "core": 18446744009282994176,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16764905253241415808,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_76798__k10",
+    "proved_value": 11,
+    "source_sha256": "1d551623b4c29ec517e6402eaca852549c3b615eb0fd2f2147a9a01b0915628c",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_76798__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          7,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          10,
           13
         ]
       ],
@@ -1911,6 +5978,342 @@
         "or",
         [
           10,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 114067,
+    "target": 340282365732515950209988319772135129088,
+    "core": 18445899378139856896,
+    "gate": "or",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 0,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      0,
+      1
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "from_dual": false,
+    "archive_table": 17215267689953028288,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77734__k10",
+    "proved_value": 11,
+    "source_sha256": "e37db131b139d5ebfd455e5becac085e826b0c8870681ffc28bf837de5e65ca5",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77734__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          4
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          15
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 114069,
+    "target": 340282365732515987988920184928320094208,
+    "core": 18445899515580907520,
+    "gate": "and",
+    "frozen": 0,
+    "partner": 1,
+    "neutral": 1,
+    "permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 17215265353520179360,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_78033__k10",
+    "proved_value": 11,
+    "source_sha256": "e1e3644511de8a3948f238304e4928f39f4051c2be5a5d1378d55ddc6e05b3b9",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_78033__k10.lean",
+    "witness_gates": [
+      [
+        "and",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        "and",
+        [
+          5,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          6,
+          11
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
+          11
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          13
+        ]
+      ],
+      [
+        "and",
+        [
+          3,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          16
+        ]
+      ]
+    ],
+    "output": 17
+  },
+  {
+    "unit": 114092,
+    "target": 340282366366264561435161956759189323776,
+    "core": 18446744043640619136,
+    "gate": "and",
+    "frozen": 6,
+    "partner": -1,
+    "neutral": 1,
+    "permutation": [
+      4,
+      3,
+      2,
+      5,
+      1,
+      0
+    ],
+    "dual_permutation": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "from_dual": true,
+    "archive_table": 16764905287603234816,
+    "archive_minimum": 10,
+    "archive_module": "V_meta_77596__k10",
+    "proved_value": 11,
+    "source_sha256": "03a97dfc590884a6984edded29250c22779a7be487bdca23ff0ce1a776fed39e",
+    "source": "https://github.com/open-goat/pequalnp-proofs/blob/d6dc2d7fc8596147815d9cc79912cca123642ebd/lean/PEqualNP/Outside/V_meta_77596__k10.lean",
+    "witness_gates": [
+      [
+        "or",
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          0
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          4,
+          3
+        ]
+      ],
+      [
+        "and",
+        [
+          11,
+          13
+        ]
+      ],
+      [
+        "or",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "and",
+        [
+          6,
           16
         ]
       ]

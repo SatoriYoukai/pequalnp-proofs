@@ -5,29 +5,42 @@ This collection contains independently replayable results for public units of th
 | Directory | Result |
 | --- | --- |
 | [seven-input-census](seven-input-census/) | Exact unrestricted minima and equal-size AND/OR circuits for 166 increasing seven-input tables. The minima are 9 for 45 tables, 10 for 120, and 11 for one. |
-| [monotone-upper-witnesses](monotone-upper-witnesses/) | 361 individual AND/OR upper witnesses, with 46,208 input evaluations. This collection includes the 166 census IDs. |
+| [monotone-upper-witnesses](monotone-upper-witnesses/) | 361 individual AND/OR upper witnesses, with 46,208 input evaluations. This collection includes the 166 first-census IDs and the 30 tight-frontier IDs. |
+| [tight-frontier-census](tight-frontier-census/) | 30 additional comparison tables with exact size 11 and matching AND/OR witnesses. Lower and upper checks use all 128 rows for each table. |
+| [second-monotone-census](second-monotone-census/) | 126 additional comparison upper witnesses, including one exact minimum of 9 and 20 exact minima of 10. |
+| [value-upper-witnesses](value-upper-witnesses/) | 1,964 upper witnesses for the separate exact-value table collection, with 251,392 input evaluations. |
+| [restriction-library](restriction-library/) | Exact sizes for 110 small-circuit classes, expanded to 7,019 ordered tables. Also includes lower bounds for 1,965 value problems and matching exact certificates for 37 seven-input tables. |
 | [L-meta-110782](L-meta-110782/) | Exact size 13 by a frontier computation and a matching circuit. Its two first-input restrictions have exact sizes 10 and 12. |
 | [L-meta-112317](L-meta-112317/) | Bounds 11 through 13. |
-| [accepted-core-lifts](accepted-core-lifts/) | Exact sizes for 21 seven-input tables derived from accepted six-input results. Nineteen have size 11 and two have size 12. |
+| [accepted-core-lifts](accepted-core-lifts/) | Exact sizes for 60 seven-input tables derived from accepted six-input results. Fifty-three have size 11 and seven have size 12. |
+| [cycle-edge-functions](additional-exact-results/cycle-edge-functions/) | Exact monotone sizes 7 and 8 for the 5-cycle and 6-cycle edge functions. |
 | [additional-exact-results](additional-exact-results/) | Exact size 11 for L-meta-113496, L-meta-113027 and L-meta-113241. L-meta-113241 also appears in the lift index. |
 
-The census, exclusions and upper witnesses in this collection are research evidence replayed by Python. The census verification covered 413,305 frontier states and 21,210,822 successor and initial-state obligations. The earlier discussion reports a local Lean check of the 13-gate witness for L-meta-110782. The exact-13 lower bound here uses the supplied computational argument. Official acceptance is established through the project checker. [Discussion #117405](https://github.com/open-goat/pequalnp-proofs/discussions/117405)
+Across the exact-result directories, 311 distinct seven-input tables have matching lower and upper bounds. The minima are 9 for 46 tables, 10 for 140, 11 for 112, 12 for 11, and 13 for two. The total counts each table once, including six restriction results also present among the accepted-core lifts and L-meta-113241, which appears in two directories. Of the 311, 217 are comparison census tables. The three dedicated upper-witness collections cover 2,451 distinct seven-input tables. The small-circuit library and the two cycle edge functions use fewer inputs and are outside these seven-input totals.
+
+The census, exclusions and upper witnesses in this collection are research evidence replayed by Python. The first census replay covered 413,305 frontier states and 21,210,822 obligations. The tight-frontier replay covered 164,962 states and 22,311,580 obligations. The earlier discussion reports a local Lean check of the 13-gate witness for L-meta-110782. The exact-13 lower bound here uses the supplied computational argument. Official acceptance is established through the project checker. [Discussion #117405](https://github.com/open-goat/pequalnp-proofs/discussions/117405), [research release discussion #120756](https://github.com/open-goat/pequalnp-proofs/discussions/120756)
 
 ## Replay
 
-Use Python 3.10 or newer and its standard library. Run from the repository root without Python optimization so verifier assertions remain active. The census and exact-13 frontier checks may take several minutes.
+Use Python 3.10 or newer and its standard library. Run from the repository root without Python optimization so verifier assertions remain active. The census, library, and exact-13 frontier checks may take several minutes.
 
 ~~~sh
 python verify_manifest.py
 python seven-input-census/verify.py
 python monotone-upper-witnesses/verify.py
+python tight-frontier-census/verify.py --index tight-frontier-census/verified-index.csv
+python second-monotone-census/replay.py
+python value-upper-witnesses/verify.py
+python restriction-library/verify.py
+python restriction-library/verify.py --library
 python L-meta-112317/verify.py
 python accepted-core-lifts/verify_lifts.py
 python additional-exact-results/verify_cofactors.py
 python additional-exact-results/verify_113241.py
+python additional-exact-results/cycle-edge-functions/verify_cycles.py
 ~~~
 
-For the exact-13 check, use the commands in [the result notes](L-meta-110782/README.md). The census verifier also accepts one or more IDs as arguments for a smaller replay.
+For the exact-13 check, use the commands in [the result notes](L-meta-110782/README.md). The first census verifier also accepts one or more IDs as arguments for a smaller replay. The restriction library README explains how to regenerate its lower-bound census.
 
 A truth table integer stores the value for row r at bit r. Within a row, input i is bit i. AND and OR use two operands, and NOT uses one. A netlist lists gates in topological order after its inputs, starting at wire 7 for seven-input tables. Each gate costs one, and fanout is unrestricted.
 
