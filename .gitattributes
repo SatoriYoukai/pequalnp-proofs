@@ -1,0 +1,2 @@
+# Preserve the exact bytes checked in SHA256SUMS across Git checkouts.
+* -text
