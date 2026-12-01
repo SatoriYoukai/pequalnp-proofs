@@ -1,0 +1,418 @@
+[
+  {
+    "unit": "L-meta-112240",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474817174/job/142046019114#step:4:1",
+    "source": {
+      "file": "V_meta_112240__k11.lean",
+      "sha256": "fd562bbc3153b0cff6070238a642f15151de45b4d8c4f63c9adbc1d61971a0e1",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/candidates/V_meta_112240__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112240__k11.statement.txt",
+      "sha256": "d7a72f2fc15379abb399f4122f33d59cea6f81a312ac650896533476f47cc5f2",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/statements/V_meta_112240__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112242",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766326#step:5:1",
+    "source": {
+      "file": "V_meta_112242__k11.lean",
+      "sha256": "d8e9b688ace7a854ef674f4aec2df461d5ac88e28d3d1ba57103bc6cffc1058a",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112242__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112242__k11.statement.txt",
+      "sha256": "08b53add4671cf09a83c26c1b28a860cc413b3415e73e21fd665462aa544ccfd",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112242__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112276",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766509#step:8:1",
+    "source": {
+      "file": "V_meta_112276__k11.lean",
+      "sha256": "42f9c80827243fe4a31520f4fe319d3404840617b6ce07bccf7d6bba48bc56f1",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112276__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112276__k11.statement.txt",
+      "sha256": "199875c5f4cbdf54b69f2d2ea659e747ff8b2040a584c3bb51a89f314d1d1147",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112276__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112303",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766509#step:6:1",
+    "source": {
+      "file": "V_meta_112303__k11.lean",
+      "sha256": "6a31c24f64d480699ac962cbd2c1db54cfff00fd83d8bcc92dbb0f0c3353ae0e",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112303__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112303__k11.statement.txt",
+      "sha256": "ea4d0c23b9050ca23d8f52d4b057ca077700fcba77138cc920d29209b92cb526",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112303__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112352",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766326#step:12:1",
+    "source": {
+      "file": "V_meta_112352__k11.lean",
+      "sha256": "e0780a16358d604377b42ed7b0e390dbd859feeaa309181cb43ea82b1ed6dfc6",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112352__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112352__k11.statement.txt",
+      "sha256": "e793a4fb6647ffbf9aceca48b4b0016351062ba1e589dd2973c71fd867366da4",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112352__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112355",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038765909#step:4:1",
+    "source": {
+      "file": "V_meta_112355__k11.lean",
+      "sha256": "2d436c2e2534a3175922adf483c6e2342bea149af37d8660d793812708c8f8b3",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112355__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112355__k11.statement.txt",
+      "sha256": "1a4798a1dd9761ca1e43aa46a43c1c0c911ef70b9468411945fc48d81e3b8504",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112355__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112363",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766326#step:4:1",
+    "source": {
+      "file": "V_meta_112363__k11.lean",
+      "sha256": "64d41d160d737eb294c7c6f17d35451d2873e886723ed6c1c586aae404447967",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_112363__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112363__k11.statement.txt",
+      "sha256": "c1df90786030b00b8fc1c28911c58ea47928093e002eaba92fa729094124ece9",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_112363__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112436",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043215283#step:6:1",
+    "source": {
+      "file": "V_meta_112436__k11.lean",
+      "sha256": "a3d30091dceab1d94e75c30817fdb678aef58b7e46882b5392ada253a3b2bf4d",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/V_meta_112436__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112436__k11.statement.txt",
+      "sha256": "14ce79cd460e7281a74b102c562af99b766e1f91b7b7df00c4a45a1bf05c3544",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/V_meta_112436__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-112934",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043215283#step:5:1",
+    "source": {
+      "file": "V_meta_112934__k11.lean",
+      "sha256": "8ddcf06886ab2aa805a6c4ebef6107644fab6679761d3028470be4e64200890e",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/V_meta_112934__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_112934__k11.statement.txt",
+      "sha256": "08428331a29691c8de3d3e4d0a6b6b9ca4f0f75499cb47588b35b09607e5fdc3",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/V_meta_112934__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113053",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043215125#step:7:1",
+    "source": {
+      "file": "V_meta_113053__k11.lean",
+      "sha256": "8ecb7ff4d922b61a84972b9ef7a72c0572af59b7181d2d463db59a94348e6cc7",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/V_meta_113053__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113053__k11.statement.txt",
+      "sha256": "94f524ddd737beb948fcf723efa486ab1d80414cff77fb84f18248e4068e20fa",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/V_meta_113053__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113122",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043215125#step:6:1",
+    "source": {
+      "file": "V_meta_113122__k11.lean",
+      "sha256": "d1e9c7c6379d6d0ee1931ae40000f57fcb8b6b5905e804e5d646a8bae304425c",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/V_meta_113122__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113122__k11.statement.txt",
+      "sha256": "efee9e4f9c57d6120a516396ed924b710d5431457329c64a1c24c7f12ba25849",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/V_meta_113122__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113220",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043215125#step:8:1",
+    "source": {
+      "file": "V_meta_113220__k11.lean",
+      "sha256": "1adcb7d7f08fd01a726b949d2a27c1db94ee57271187ce4d86f793380b51f9e1",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/V_meta_113220__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113220__k11.statement.txt",
+      "sha256": "4eb0647e91d45a21ea588e2b8934f4c615845564121992e71b4e7fcc29b9975c",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/V_meta_113220__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113241",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766326#step:10:1",
+    "source": {
+      "file": "V_meta_113241__k11.lean",
+      "sha256": "e6a999cac865658e079a032ba20d31c7ca9589726da76021a73ef8e56e798a1c",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_113241__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113241__k11.statement.txt",
+      "sha256": "78e193c74c4c506283a5984b82a0d412387f1b5e2ccccf2ec0611a1d2a898287",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_113241__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113437",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038765909#step:5:1",
+    "source": {
+      "file": "V_meta_113437__k11.lean",
+      "sha256": "2f4d803ad1a4a676388fe2d1ec3cacfbe8afb4b43ba8cf8eab99eedcac22962c",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_113437__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113437__k11.statement.txt",
+      "sha256": "ca6bccc9472e8bef93ab6935a5f1daadbbb3e71c5009dd0f978eae772ab37575",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_113437__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113513",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766509#step:4:1",
+    "source": {
+      "file": "V_meta_113513__k11.lean",
+      "sha256": "ef224cd2c255155029501857b6ca34cbac8aa715a3773ef1ceefc147d3c854e3",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_113513__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113513__k11.statement.txt",
+      "sha256": "fe4137c9a699a2f26ff924a8c05d3977fc8d2450e7ad45aff3d2eb733d009007",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_113513__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-113958",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474817174/job/142046019114#step:5:1",
+    "source": {
+      "file": "V_meta_113958__k11.lean",
+      "sha256": "380306208956932015af60bb66b4b93ce661507900a0c39e24408792487d855b",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/candidates/V_meta_113958__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_113958__k11.statement.txt",
+      "sha256": "4df18033bd86a392b5beada42e6719ed9401bdedf6ae19162b7ed461a76f8c77",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/statements/V_meta_113958__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-114069",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766509#step:5:1",
+    "source": {
+      "file": "V_meta_114069__k11.lean",
+      "sha256": "813109aae0f893d87f31b40137f9b279357205c25cb0df29e95ac75f0c68ba0b",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_114069__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_114069__k11.statement.txt",
+      "sha256": "3ce6b99f88ac1884f499ff1c528b23de616a70ee7e4b6d539e4e8339a13aedaa",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_114069__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-114200",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766509#step:7:1",
+    "source": {
+      "file": "V_meta_114200__k11.lean",
+      "sha256": "f372e2279867d078e93bbde570889fc891ba244fc04e15a591b3350a544e7235",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_114200__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_114200__k11.statement.txt",
+      "sha256": "1d826c1b284a59effafef8e857c6aa307430df843b70891d3125f5ac359420e7",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_114200__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-114206",
+    "value": 11,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46472766285/job/142038766326#step:11:1",
+    "source": {
+      "file": "V_meta_114206__k11.lean",
+      "sha256": "2745dbd454e6304cbfb53237c1b5347f68e7417f4d823984bfe1909688baa7ec",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/candidates/V_meta_114206__k11.lean"
+    },
+    "statement": {
+      "file": "V_meta_114206__k11.statement.txt",
+      "sha256": "bbc9bca9b9f601a23f98caa4a7331ea126449c4d17368f1578ce01c3fd204a6f",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/789bd9873bf0bc18fff308774b1d514c3e4ce972/verify-sol/statements/V_meta_114206__k11.txt"
+    }
+  },
+  {
+    "unit": "L-meta-114380",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46465427156/job/142012688467#step:3:611",
+    "source": {
+      "file": "L_meta_114380.lean",
+      "sha256": "01ca7b861ea554c56a354ea608851cac133235dace5b63b55aa14d7e691eafcb",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/candidates/L_meta_114380.lean"
+    },
+    "statement": {
+      "file": "L_meta_114380.statement.txt",
+      "sha256": "cc5cf4ea87db176d2cca876f5a22518130ec272c3d150342dc748913135191bc",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/statements/L_meta_114380.txt"
+    }
+  },
+  {
+    "unit": "L-meta-114381",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46465427156/job/142012688467#step:3:862",
+    "source": {
+      "file": "L_meta_114381.lean",
+      "sha256": "a279812e8ae4d275d01161ea1343f511071eb83313973c809fb1f82fbcac8f6b",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/candidates/L_meta_114381.lean"
+    },
+    "statement": {
+      "file": "L_meta_114381.statement.txt",
+      "sha256": "222c256a8c69f4903b694dd4a3f3600ce6c6d151a47e8b893dc39de766647164",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/statements/L_meta_114381.txt"
+    }
+  },
+  {
+    "unit": "L-meta-115101",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46465427156/job/142012688467#step:3:707",
+    "source": {
+      "file": "L_meta_115101.lean",
+      "sha256": "10790c23e208bd0f0f03b08dcae2b245a526c1ccedd0d895395a1362f12d7c3b",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/candidates/L_meta_115101.lean"
+    },
+    "statement": {
+      "file": "L_meta_115101.statement.txt",
+      "sha256": "725f963d14d0ea29e18e46c7de1747cb00d4210bff7f9e7315611d171e23b976",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/statements/L_meta_115101.txt"
+    }
+  },
+  {
+    "unit": "L-meta-115219",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474817174/job/142046019114#step:6:1",
+    "source": {
+      "file": "L_meta_115219.lean",
+      "sha256": "f59b56d79edce601d4d8c80514c050536072a93f3f9984c0f35942b368472be4",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/candidates/L_meta_115219.lean"
+    },
+    "statement": {
+      "file": "L_meta_115219.statement.txt",
+      "sha256": "b3361f8cef645e68a91d95c85081d1400fbd823324ca669fdb772b9cd66bc2e8",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/379ad3f1080619f53ab5a99d1ac838a599e6f811/verify-sol/statements/L_meta_115219.txt"
+    }
+  },
+  {
+    "unit": "L-meta-115360",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043214653#step:7:1",
+    "source": {
+      "file": "L_meta_115360.lean",
+      "sha256": "6f6158717fcf243c67fe3ce6e8fee4f823515763b68098fdf010a65601f7d58d",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/L_meta_115360.lean"
+    },
+    "statement": {
+      "file": "L_meta_115360.statement.txt",
+      "sha256": "5690463f35ad15ea684d41de224879fc986dde638b65e32a5c902b150f9aac78",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/L_meta_115360.txt"
+    }
+  },
+  {
+    "unit": "L-meta-115399",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46465427156/job/142012688467#step:3:759",
+    "source": {
+      "file": "L_meta_115399.lean",
+      "sha256": "aa69a9cc392d571f5abd2f29fef4868f6692741343a49af34f45882ffad88113",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/candidates/L_meta_115399.lean"
+    },
+    "statement": {
+      "file": "L_meta_115399.statement.txt",
+      "sha256": "a1ff0e449b65c3304352e950f2e2c73373adb35d1bcd5ef3cbdb578367429092",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/586e1403ae4e9b78a219db28bf23e680dc47b13b/verify-sol/statements/L_meta_115399.txt"
+    }
+  },
+  {
+    "unit": "L-meta-115432",
+    "value": null,
+    "checker_verdict": "ACCEPTED",
+    "checker_step": "https://github.com/SatoriYoukai/pequalnp-proofs/actions/runs/46474022292/job/142043214653#step:6:1",
+    "source": {
+      "file": "L_meta_115432.lean",
+      "sha256": "0c62503f4f86e610d515f7834e5b3cde21b478105c7ab33f6bf60c4e58caee36",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/candidates/L_meta_115432.lean"
+    },
+    "statement": {
+      "file": "L_meta_115432.statement.txt",
+      "sha256": "1ac8b24a668ab3dde0763eb7596b4d5b405fe07c4d66a75418d06aa541d2067b",
+      "checker_input": "https://github.com/SatoriYoukai/pequalnp-proofs/blob/00094936c68cfcafe0658fc523aaae75d6cbfd75/verify-sol/statements/L_meta_115432.txt"
+    }
+  }
+]
